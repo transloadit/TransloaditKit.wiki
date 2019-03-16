@@ -1,4 +1,3 @@
-# Transloadit
 ## Initialize 
 Initialize your `Transloadit` object. It may be best to define this globally to avoid having to define multiple instances. 
 
