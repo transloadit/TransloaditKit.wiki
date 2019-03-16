@@ -1,1 +1,0 @@
-Install is easy with Cocoa Pods, or you can manually install.
